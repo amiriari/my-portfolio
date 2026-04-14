@@ -1,0 +1,140 @@
+.about-page {
+  padding: 40px 127px;
+  text-align: left;
+}
+
+.about-title {
+  font-family: "Inclusive Sans", sans-serif;
+  font-size: 96px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 40px;
+  line-height: 1;
+}
+
+.about-body {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.about-left {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex: 1;
+}
+
+.about-photo {
+  width: 363px;
+  height: 411px;
+  object-fit: cover;
+  border-radius: 206px;
+  display: block;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 516px;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  color: #000;
+  line-height: 1.5;
+}
+
+/* Polaroid strip */
+.about-right {
+  flex-shrink: 0;
+  padding-top: 8px;
+}
+
+.polaroid-window {
+  height: 780px;
+  width: 240px;
+  overflow: hidden;
+}
+
+.polaroid-track {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: polaroidScroll 18s linear infinite;
+}
+
+.polaroid-track:hover {
+  animation-play-state: paused;
+}
+
+.polaroid {
+  background: #fff;
+  padding: 10px 10px 36px 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 220px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.polaroid-photo {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.polaroid-caption {
+  font-family: "Caveat", cursive;
+  font-size: 16px;
+  color: #333;
+  text-align: center;
+  margin-top: 8px;
+  line-height: 1.3;
+}
+
+@keyframes polaroidScroll {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@media (max-width: 900px) {
+  .about-page {
+    padding: 24px 24px;
+  }
+
+  .about-title {
+    font-size: 56px;
+  }
+
+  .about-body {
+    flex-direction: column;
+  }
+
+  .about-photo {
+    width: 260px;
+    height: 295px;
+  }
+
+  .about-text {
+    font-size: 16px;
+  }
+
+  .polaroid-window {
+    width: 100%;
+    height: 320px;
+  }
+
+  .polaroid-track {
+    flex-direction: row;
+    animation: polaroidScrollH 18s linear infinite;
+  }
+
+  @keyframes polaroidScrollH {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}

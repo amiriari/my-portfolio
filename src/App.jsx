@@ -33,6 +33,10 @@ function Home() {
   return (
     <main className="main">
       <img src={ariana} alt="ariana" className="ariana-logo" />
+      <div className="home-intro">
+        <p className="home-tagline">i design products and build them, from user research to front-end code.</p>
+        <Link to="/projects" className="home-link">View my work</Link>
+      </div>
     </main>
   );
 }

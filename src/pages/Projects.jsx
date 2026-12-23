@@ -123,12 +123,12 @@ export default function Projects() {
             i worked with my mentor Derek Mendez and the Structural and Molecular Biology group at SSRL to develop AI-driven tools for X-ray diffraction analysis, using deep learning to automate beam center prediction in diffraction images.
           </p>
           <p className="project-description">
-            through training ResNet and EfficientNet architectures on 10,080 simulated diffraction images, our models achieved 2.88-pixel beam center accuracy on real experimental data. we optimized GPU-accelerated inference to run at 2.9 milliseconds per image, 45x faster than CPU, enabling near-real-time feedback for crystallographers. findings were presented as a research poster and written up as a formal internship paper.
+            through training ResNet architectures on 10,080 simulated diffraction images, our models achieved 2.88-pixel beam center accuracy on real experimental data. we optimized GPU-accelerated inference to run at 2.9 milliseconds per image, 45x faster than CPU, enabling near-real-time feedback for crystallographers. findings were presented as a research poster and written up as a formal internship paper.
           </p>
 
           <div className="project-meta">
             <p><span className="meta-label">skills</span> machine learning, computer vision, model training &amp; evaluation</p>
-            <p><span className="meta-label">tools</span> PyTorch, ResNet, EfficientNet, Python, GitHub, Bash, GPU/CPU workflows</p>
+            <p><span className="meta-label">tools</span> PyTorch, ResNet, Python, GitHub, Bash, GPU/CPU workflows</p>
           </div>
 
           <a href="/slac_research_paper.pdf" target="_blank" rel="noopener noreferrer" className="paper-link">

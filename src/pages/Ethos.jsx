@@ -77,7 +77,7 @@ function Section({ id, title, children, media }) {
     <section id={id}>
       <div className="ethos-row">
         <h2>{title}</h2>
-        <div className="ethos-text">{children}</div>
+        {children && <div className="ethos-text">{children}</div>}
       </div>
       {media}
     </section>
@@ -162,12 +162,7 @@ export default function Ethos() {
             <Flow title="Website animation" steps={animationFlow} />
           </nav>
         }
-      >
-        <p>
-          I wrote the interview guide, interviewed doctors and designed the dashboard screens with my team, and
-          co-created the website animation in Adobe After Effects.
-        </p>
-      </Section>
+      />
 
       <Section
         id="original"
@@ -294,7 +289,6 @@ export default function Ethos() {
           starts with a ripple: the dot in the logo floats away, grows into a glowing orb, and opens into the
           words “ethos connects.”
         </p>
-        <p>A teammate illustrated the storyboard, and the two of us animated it together.</p>
       </Section>
 
       <Section

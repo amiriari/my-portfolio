@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "./Projects.css";
 import slacPoster from "../assets/slac_poster.jpg";
 
@@ -9,6 +10,7 @@ export default function Projects() {
       <div className="project-entry">
         <div className="project-text">
           <p className="project-org">Ethos | 2025</p>
+          <Link to="/projects/ethos" className="case-study-btn">View case study</Link>
           <p className="project-role">technology consultant, avenues consulting group</p>
 
           <p className="project-description">

@@ -1,4 +1,5 @@
 import "./About.css";
+import profilePhoto from "../assets/profile.jpg";
 import uscFriends from "../assets/usc_friends.jpg";
 import afghanBanquet from "../assets/afghan_banquet.jpg";
 import avenuesFriends from "../assets/avenues_friends.jpg";
@@ -7,8 +8,6 @@ import snowboarding from "../assets/snowboarding.jpg";
 import firstPresentation from "../assets/first_presentation.jpg";
 import laTm from "../assets/la_tm.jpg";
 import teaching from "../assets/teaching.jpg";
-
-const profilePhoto = "https://www.figma.com/api/mcp/asset/c8cb72f0-f80a-4124-8259-8ffafde37c6b";
 
 const polaroids = [
   { src: uscFriends,     caption: "with usc friends!",        rotate: "-2deg"  },

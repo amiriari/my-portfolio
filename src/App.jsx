@@ -4,6 +4,7 @@ import ariana from "./assets/ariana.png";
 import pomegranate from "./assets/pomegranate.png";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
+import Ethos from "./pages/Ethos";
 import "./App.css";
 
 function Nav() {
@@ -50,6 +51,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/projects/ethos" element={<Ethos />} />
         </Routes>
       </div>
     </BrowserRouter>

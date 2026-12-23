@@ -23,9 +23,9 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 979px;
+  max-width: 720px;
   font-family: "Inter", sans-serif;
-  font-size: 12px;
+  font-size: 16px;
   color: #000;
   line-height: 1.5;
 }
@@ -50,11 +50,12 @@
 
 .project-meta p {
   margin: 0;
+  display: flex;
 }
 
 .meta-label {
+  flex: 0 0 72px;
   font-weight: bold;
-  margin-right: 24px;
 }
 
 .project-poster {
@@ -67,7 +68,7 @@
 .paper-link {
   display: inline-block;
   font-family: "Inter", sans-serif;
-  font-size: 12px;
+  font-size: 16px;
   color: #000;
   text-decoration: underline;
   margin-top: 4px;
@@ -96,7 +97,7 @@
   }
 
   .projects-title {
-    font-size: 56px;
+    font-size: clamp(44px, 15vw, 56px);
   }
 
   .project-poster {

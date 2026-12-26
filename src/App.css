@@ -90,21 +90,13 @@ body {
   position: relative;
   margin-top: max(24px - 16.2vw, -156px);
   padding: 0 24px 48px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
   font-family: "Inter", sans-serif;
   color: #000;
   line-height: 1.5;
 }
 
-.home-tagline {
-  font-size: 20px;
-  text-wrap: balance;
-}
-
 .home-link {
+  display: inline-block;
   padding: 8px 0;
   font-size: 18px;
   font-weight: bold;
@@ -115,10 +107,4 @@ body {
 
 .home-link:hover {
   opacity: 0.6;
-}
-
-@media (max-width: 768px) {
-  .home-tagline {
-    font-size: 18px;
-  }
 }
